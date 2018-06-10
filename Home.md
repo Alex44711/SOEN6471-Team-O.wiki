@@ -1,6 +1,6 @@
 # Meeting Log
 ***
-##1st Meeting
+## 1st Meeting
 ### Location: Hall Building 544
 ### Time: 2018-05-14(10 minutes)
 ### People present: all team members
